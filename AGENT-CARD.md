@@ -4,7 +4,7 @@
 - **Назва:** test-design-lookup-agent
 - **Версія:** 1.0.0
 - **Дата:** 14.12.2026
-- **Автор:** [ПІБ студента], група [Шифр групи], e-mail [e-mail]
+- **Автор:** Деркач Максим, група ПЗПІ-23-4, e-mail maksym.derkach1@nure.ua
 - **Ліцензія:** MIT
 - **Посилання на архів:** [посилання на Google Диску]
 - **Репозиторій GitHub:** https://github.com/nureMaxDerkach/lab01-agents

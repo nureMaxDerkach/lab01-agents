@@ -6,7 +6,7 @@
 - **Дата:** 14.12.2026
 - **Автор:** Деркач Максим, група ПЗПІ-23-4, e-mail maksym.derkach1@nure.ua
 - **Ліцензія:** MIT
-- **Посилання на архів:** [посилання на Google Диску]
+- **Посилання на архів:** https://drive.google.com/file/d/1DMxQiqHndlyhio2ev404e3nqAAAs_o42/view?usp=sharing
 - **Репозиторій GitHub:** https://github.com/nureMaxDerkach/lab01-agents
 
 ## 2. Призначення
